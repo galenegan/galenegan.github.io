@@ -14,6 +14,10 @@ author_profile: true
   gtag('config', 'G-1G9CHBPGPG');
 </script>
 
+## 2026
+
+**Egan, G.**, Scully, M., & Zippel, S. (*submitted*). Turbulence Energetics Above, Below, and Across the Air-Sea Interface.
+
 ## 2025
 **Egan, G.** (2025). Phase-resolved shear stress and sediment flux profiles in a combined wave-current bottom boundary layer. *ARC Geophysical Research (1)*13. doi: https://doi.org/10.5149/ARC-GR.1704
 
